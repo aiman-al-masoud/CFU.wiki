@@ -1,6 +1,6 @@
 Benvenuti alla wiki di CFU (Classroom Finder Utility)!
 
-[quick intro clips](https://www.youtube.com/watch?v=F5KmU0xzSB4&list=PLDBlrAcm-MvNKeVxGezsUqBXKhVHRZNia&index=2)
+[video-intro veloce](https://www.youtube.com/watch?v=F5KmU0xzSB4&list=PLDBlrAcm-MvNKeVxGezsUqBXKhVHRZNia&index=2)
 
 
         Una utility per Android pensata per elaborare 
