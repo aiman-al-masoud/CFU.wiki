@@ -5,8 +5,6 @@ Welcome to the CFU (Classroom Finder Utility) wiki!
 ![](https://github.com/aiman-al-masoud/CFU/blob/master/app/src/main/ic_launcher-playstore.png)
 
 
-Classroom Finder Utility
-
 
         An android utility meant to parse time tables,
         for the purpose of extracting valuable information
