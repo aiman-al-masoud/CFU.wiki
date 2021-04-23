@@ -1,5 +1,7 @@
 Benvenuti alla wiki di CFU (Classroom Finder Utility)!
 
+[alpha release disponibile qui](https://github.com/aiman-al-masoud/CFU/releases)
+
 [video-intro veloce](https://www.youtube.com/watch?v=F5KmU0xzSB4&list=PLDBlrAcm-MvNKeVxGezsUqBXKhVHRZNia&index=2)
 
 
