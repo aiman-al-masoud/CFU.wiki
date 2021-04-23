@@ -16,7 +16,7 @@ Benvenuti alla wiki di CFU (Classroom Finder Utility)!
         tabelle, scrivendo un file di testo.
 
         Questo è un prodotto sperimentale, non si offre
-        nessuna garanzia di corretto funzionamento.
+        alcuna garanzia di corretto funzionamento.
         Non mi prendo alcuna responsabilità relativa 
         ad eventuali danni morali o materiali causati
         dall'uso di questo prodotto.
