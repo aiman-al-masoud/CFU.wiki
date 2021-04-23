@@ -18,7 +18,7 @@ Benvenuti alla wiki di CFU (Classroom Finder Utility)!
         Questo è un prodotto sperimentale, non si offre
         nessuna garanzia di corretto funzionamento.
         Non mi prendo alcuna responsabilità relativa 
-        ad eventuali danni morali o materiali causati
+        ad eventuali danni morali o materiali derivati
         dall'uso di questo prodotto.
   
         Il codice è disponibile liberamente su GitHub.
