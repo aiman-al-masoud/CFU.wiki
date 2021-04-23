@@ -1,5 +1,7 @@
 Welcome to the CFU (Classroom Finder Utility) wiki!
 
+[alpha release available for download here](https://github.com/aiman-al-masoud/CFU/releases)
+
 [quick intro clips](https://www.youtube.com/watch?v=F5KmU0xzSB4&list=PLDBlrAcm-MvNKeVxGezsUqBXKhVHRZNia&index=2)
 
         An android utility meant to parse time tables,
